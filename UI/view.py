@@ -56,3 +56,6 @@ class View:
 
     def alert(self, msg):
         self._alert.show_alert(msg)
+
+
+# prova per commit e push
